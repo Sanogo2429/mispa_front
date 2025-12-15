@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "name": "Soin Signature Éclat",
+    "category": "Visage",
+    "description": "Un soin d'exception alliant techniques manuelles et haute technologie pour révéler l'éclat naturel de votre peau. Comprend un nettoyage profond, un massage liftant et un masque personnalisé.",
+    "duration": 90,
+    "price": 180,
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800"
+  },
+  {
+    "id": "2",
+    "name": "Massage Relaxant aux Pierres Chaudes",
+    "category": "Corps",
+    "description": "Voyage sensoriel unique utilisant des pierres de basalte chauffées pour dénouer les tensions musculaires et apporter une relaxation profonde.",
+    "duration": 75,
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800"
+  },
+  {
+    "id": "3",
+    "name": "Manucure Prestige",
+    "category": "Mains",
+    "description": "Soin complet des mains incluant gommage, massage, soin des cuticules et pose de vernis semi-permanent de votre choix.",
+    "duration": 60,
+    "price": 75,
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800"
+  },
+  {
+    "id": "4",
+    "name": "Pédicure Spa Luxe",
+    "category": "Pieds",
+    "description": "Rituel de beauté complet pour vos pieds : bain aromatique, gommage, masque hydratant et vernis longue tenue.",
+    "duration": 75,
+    "price": 85,
+    "image": "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800"
+  },
+  {
+    "id": "5",
+    "name": "Modelage Corps Anti-Stress",
+    "category": "Corps",
+    "description": "Massage enveloppant aux huiles essentielles bio pour libérer les tensions et retrouver sérénité et bien-être.",
+    "duration": 60,
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800"
+  },
+  {
+    "id": "6",
+    "name": "Soin Anti-Âge Premium",
+    "category": "Visage",
+    "description": "Protocole avancé combinant acide hyaluronique, vitamine C et LED-thérapie pour un effet lifting immédiat et durable.",
+    "duration": 90,
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800"
+  },
+  {
+    "id": "7",
+    "name": "Épilation Intégrale",
+    "category": "Épilation",
+    "description": "Épilation douce à la cire orientale pour une peau parfaitement lisse. Jambes, maillot et aisselles.",
+    "duration": 90,
+    "price": 95,
+    "image": "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=800"
+  }
+]
