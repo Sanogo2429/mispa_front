@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "userId": "2",
+    "serviceId": "1",
+    "serviceName": "Soin Signature Éclat",
+    "date": "2024-01-15",
+    "time": "10:00",
+    "status": "completed",
+    "price": 180
+  },
+  {
+    "id": "2",
+    "userId": "2",
+    "serviceId": "3",
+    "serviceName": "Manucure Prestige",
+    "date": "2024-01-22",
+    "time": "14:30",
+    "status": "completed",
+    "price": 75
+  },
+  {
+    "id": "3",
+    "userId": "2",
+    "serviceId": "2",
+    "serviceName": "Massage Relaxant aux Pierres Chaudes",
+    "date": "2024-02-05",
+    "time": "11:00",
+    "status": "upcoming",
+    "price": 150
+  }
+]

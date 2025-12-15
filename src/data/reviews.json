@@ -1,0 +1,49 @@
+[
+  {
+    "id": "1",
+    "userId": "2",
+    "userName": "Marie L.",
+    "type": "service",
+    "targetId": "1",
+    "rating": 5,
+    "comment": "Un moment de pur bonheur ! Le soin signature est absolument divin, ma peau n'a jamais été aussi lumineuse.",
+    "date": "2024-01-16"
+  },
+  {
+    "id": "2",
+    "userId": "2",
+    "userName": "Marie L.",
+    "type": "product",
+    "targetId": "1",
+    "rating": 5,
+    "comment": "Ce sérum est une vraie pépite. Résultats visibles dès la première semaine !",
+    "date": "2024-01-18"
+  },
+  {
+    "id": "3",
+    "userName": "Camille D.",
+    "type": "service",
+    "targetId": "2",
+    "rating": 5,
+    "comment": "Le massage aux pierres chaudes m'a transportée. Personnel adorable et ambiance zen parfaite.",
+    "date": "2024-01-20"
+  },
+  {
+    "id": "4",
+    "userName": "Isabelle M.",
+    "type": "service",
+    "targetId": "3",
+    "rating": 4,
+    "comment": "Très belle manucure, les produits sont de qualité. Je reviendrai !",
+    "date": "2024-01-22"
+  },
+  {
+    "id": "5",
+    "userName": "Sophie B.",
+    "type": "product",
+    "targetId": "6",
+    "rating": 5,
+    "comment": "Le coffret découverte est parfait pour tester la gamme. Emballage sublime, idéal pour offrir.",
+    "date": "2024-01-25"
+  }
+]

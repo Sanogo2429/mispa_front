@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ORD-001",
+    "userId": "2",
+    "date": "2024-01-10",
+    "status": "delivered",
+    "items": [
+      { "productId": "1", "name": "Sérum Éclat Absolu", "quantity": 1, "price": 89 },
+      { "productId": "5", "name": "Baume Lèvres Nourrissant", "quantity": 2, "price": 18 }
+    ],
+    "subtotal": 125,
+    "shipping": 5.90,
+    "total": 130.90
+  },
+  {
+    "id": "ORD-002",
+    "userId": "2",
+    "date": "2024-01-25",
+    "status": "shipped",
+    "items": [
+      { "productId": "6", "name": "Coffret Découverte Spa", "quantity": 1, "price": 195 }
+    ],
+    "subtotal": 195,
+    "shipping": 0,
+    "total": 195
+  }
+]
