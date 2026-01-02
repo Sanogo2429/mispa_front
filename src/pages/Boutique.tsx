@@ -1,23 +1,24 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Star, ShoppingBag, Filter } from 'lucide-react';
+import { Star, ShoppingBag, Filter, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Layout } from '@/components/layout/Layout';
 import { useCart } from '@/contexts/CartContext';
 import { useToast } from '@/hooks/use-toast';
-import productsData from '@/data/products.json';
+import { useProducts, Product } from '@/hooks/useProducts';
 
 export default function Boutique() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const { addItem } = useCart();
   const { toast } = useToast();
+  const { data: products = [], isLoading, error } = useProducts();
 
-  const categories = ['all', ...new Set(productsData.map((p) => p.category))];
+  const categories = ['all', ...new Set(products.map((p) => p.category))];
   const filteredProducts = selectedCategory === 'all'
-    ? productsData
-    : productsData.filter((p) => p.category === selectedCategory);
+    ? products
+    : products.filter((p) => p.category === selectedCategory);
 
-  const handleAddToCart = (product: typeof productsData[0]) => {
+  const handleAddToCart = (product: Product) => {
     addItem({
       id: product.id,
       name: product.name,
@@ -52,22 +53,43 @@ export default function Boutique() {
       {/* Products */}
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
-          {/* Filters */}
-          <div className="flex flex-wrap items-center gap-4 mb-12">
-            <Filter className="h-5 w-5 text-muted-foreground" />
-            {categories.map((category) => (
-              <Button
-                key={category}
-                variant={selectedCategory === category ? 'default' : 'outline'}
-                size="sm"
-                onClick={() => setSelectedCategory(category)}
-              >
-                {category === 'all' ? 'Tous' : category}
+          {/* Loading State */}
+          {isLoading && (
+            <div className="flex items-center justify-center py-20">
+              <Loader2 className="h-8 w-8 animate-spin text-primary" />
+              <span className="ml-3 text-muted-foreground">Chargement des produits...</span>
+            </div>
+          )}
+
+          {/* Error State */}
+          {error && (
+            <div className="text-center py-20">
+              <p className="text-destructive mb-4">Erreur lors du chargement des produits.</p>
+              <Button variant="outline" onClick={() => window.location.reload()}>
+                Réessayer
               </Button>
-            ))}
-          </div>
+            </div>
+          )}
+
+          {/* Filters */}
+          {!isLoading && !error && (
+            <div className="flex flex-wrap items-center gap-4 mb-12">
+              <Filter className="h-5 w-5 text-muted-foreground" />
+              {categories.map((category) => (
+                <Button
+                  key={category}
+                  variant={selectedCategory === category ? 'default' : 'outline'}
+                  size="sm"
+                  onClick={() => setSelectedCategory(category)}
+                >
+                  {category === 'all' ? 'Tous' : category}
+                </Button>
+              ))}
+            </div>
+          )}
 
           {/* Products Grid */}
+          {!isLoading && !error && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
             {filteredProducts.map((product, index) => (
               <div
@@ -128,6 +150,7 @@ export default function Boutique() {
               </div>
             ))}
           </div>
+          )}
         </div>
       </section>
     </Layout>
