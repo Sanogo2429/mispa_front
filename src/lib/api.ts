@@ -1,5 +1,6 @@
 import axios from 'axios';
 
+<<<<<<< HEAD
 const API_BASE_URL = 'http://127.0.0.1:8000/api';
 
 export const api = axios.create({
@@ -86,3 +87,15 @@ export const reviewsApi = {
 };
 
 export default api;
+=======
+// Instance Axios pour communiquer avec ton futur backend Symfony
+export const api = axios.create({
+  baseURL: 'http://localhost:8000/api', // Adresse standard de Symfony
+  headers: {
+    'Content-Type': 'application/json',
+    'Accept': 'application/json',
+  }
+});
+
+export default api;
+>>>>>>> 1f8c9a9 (Mise à jour submodule frontend)
